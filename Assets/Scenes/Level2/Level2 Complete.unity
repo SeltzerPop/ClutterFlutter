@@ -1753,6 +1753,8 @@ MonoBehaviour:
   - Level3
   - Level3 Complete
   keyController: {fileID: 0}
+  moveBackToOrigin: {fileID: 0}
+  treasureChestButton: {fileID: 0}
 --- !u!4 &2038413778
 Transform:
   m_ObjectHideFlags: 0
@@ -1842,7 +1844,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4973521873232700657, guid: 8cce5661b0fbcbf40aede572343132c2, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 5094381686275428968, guid: 8cce5661b0fbcbf40aede572343132c2, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -2171,7 +2173,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 3
+  m_SortingOrder: 13
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 82ccb55ff35a83c47863f81d41820fbf, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
