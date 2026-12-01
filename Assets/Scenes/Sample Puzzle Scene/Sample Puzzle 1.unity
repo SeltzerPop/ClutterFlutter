@@ -130,9 +130,9 @@ GameObject:
   - component: {fileID: 14793346}
   - component: {fileID: 14793347}
   - component: {fileID: 14793348}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: New Project_07 1_0
-  m_TagString: Can Rotate
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -771,9 +771,9 @@ GameObject:
   - component: {fileID: 943911734}
   - component: {fileID: 943911735}
   - component: {fileID: 943911736}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: New Project_08 1_0
-  m_TagString: Can Rotate
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1108,9 +1108,9 @@ GameObject:
   - component: {fileID: 1073888526}
   - component: {fileID: 1073888527}
   - component: {fileID: 1073888528}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: New Project_12 1_0
-  m_TagString: Can Rotate
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1936,7 +1936,7 @@ GameObject:
   - component: {fileID: 1359970853}
   - component: {fileID: 1359970854}
   m_Layer: 0
-  m_Name: Moon
+  m_Name: Puzzle Pieces
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2026,16 +2026,15 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 44bf41e19a2a0654797f84df8599b669, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: '::'
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleController
   starPieces: []
   draggingController: {fileID: 0}
   rotations:
   - {x: 0, y: 0, z: 90}
-  - {x: 0, y: 0, z: -90}
   - {x: 0, y: 0, z: 180}
-  - {x: 0, y: 0, z: 0}
+  - {x: 0, y: 0, z: -90}
   completed: {fileID: 302758355}
-  starKey: {fileID: 0}
+  puzzle: {fileID: 0}
   keyController: {fileID: 0}
   anim: {fileID: 0}
   transition: {fileID: 545494503}

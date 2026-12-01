@@ -2,6 +2,7 @@ using UnityEngine;
 using System.Collections.Generic;
 using System.Collections;
 using UnityEngine.SceneManagement;
+using UnityEditor.Experimental.GraphView;
 
 public class PuzzleController : MonoBehaviour
 {
@@ -9,7 +10,7 @@ public class PuzzleController : MonoBehaviour
     public DraggingController draggingController;
     public Vector3[] rotations;
     public GameObject completed;
-    public GameObject starKey;
+    public GameObject puzzle;
     public KeyController keyController;
     bool puzzleSolved;
     public Animator anim;
@@ -19,6 +20,7 @@ public class PuzzleController : MonoBehaviour
 
     void Start()
     {
+        puzzle = this.gameObject;
         if (GameObject.Find("Key Controller")) keyController = GameObject.Find ("Key Controller").GetComponent<KeyController>();
         if (GameObject.Find("Dragging Controller")) draggingController = GameObject.Find("Dragging Controller").GetComponent<DraggingController>();
 
@@ -34,40 +36,39 @@ public class PuzzleController : MonoBehaviour
 
     void Update()
     {
-        if (draggingController != null) {
-            StartCoroutine(CheckPuzzle());
+        CheckPuzzle();
+       
 
-                if (completed.transform.childCount == starPieces.Count) {
+        if (completed.transform.childCount == starPieces.Count) {
                     print("WOO");
                     StartCoroutine(Exit());
-                }
-
-           
-
-                
-        }
+                }               
+        
         
     }
 
-    IEnumerator CheckPuzzle()
+  
+
+    void CheckPuzzle()
     {
         for (int i = 0; i < starPieces.Count; i++)
         {
-            if (starPieces[i].transform.localEulerAngles.z >= -45f &&
-                starPieces[i].transform.localEulerAngles.z <= 45f)
+
+            if (starPieces[i].transform.localEulerAngles.z <= 5f && starPieces[i].transform.localEulerAngles.z >= -5f)
             {
+                starPieces[i].transform.transform.localEulerAngles = new Vector3(0, 0, 0);
+               
+                print("Piece" + starPieces[i].transform.name + "is correct" +
+                    "\n Completed " + completed.transform.childCount + "/" + starPieces.Count);
 
-                starPieces[i].transform.localEulerAngles = Vector3.zero;
-
+            }
+            if (starPieces[i].transform.localEulerAngles.z == 0)
+            {
                 starPieces[i].transform.parent = completed.transform;
             }
-
-            if (draggingController.hit && draggingController.hit.transform.localEulerAngles == Vector3.zero && draggingController.hit.transform.CompareTag("Can Rotate"))
-            {
-                draggingController.hit.transform.tag = "Untagged";
-                draggingController.hit.transform.gameObject.layer = 0;
+            else { 
+                starPieces[i].transform.parent = puzzle.transform;
             }
-            yield return null;
         }
     }
 

@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 public class DraggingController : MonoBehaviour
 {
     private Transform dragging = null;
-    Vector3 rotation = new Vector3 (0,0,10);
+    Vector3 rotation = new Vector3 (0,0,90);
     private Vector3 offset;
     [SerializeField] private LayerMask movableLayers;
     public RaycastHit2D hit;
@@ -36,21 +36,7 @@ public class DraggingController : MonoBehaviour
                 {
 
                     //rotate object on the z axis
-                   
-                       if (SceneManager.GetActiveScene().name != "Sample Puzzle")
-                            {
-                                hit.transform.localEulerAngles += rotation; //rotate to the left
-                       }
-
-                        if (SceneManager.GetSceneByName("Sample Puzzle 1").isLoaded ||
-                            SceneManager.GetSceneByName("Sample Puzzle 2").isLoaded ||
-                            SceneManager.GetSceneByName("Sample Puzzle 3").isLoaded) {
-                            print("here");
-                            hit.transform.localEulerAngles += new Vector3 (0,0,45);
-                        }
-                    
-                    
-                   
+                      hit.transform.localEulerAngles += rotation; //rotate to the left
                 }
                 
                 if (hit.transform.CompareTag("Can Move"))
