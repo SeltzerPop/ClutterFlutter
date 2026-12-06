@@ -370,7 +370,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7711058996168144738, guid: f83b7795920a1f84e87a785a960d0ad6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1685,7 +1685,7 @@ GameObject:
   - component: {fileID: 554627301}
   - component: {fileID: 554627302}
   m_Layer: 9
-  m_Name: Layer 3_0 (1)
+  m_Name: potion (blue)
   m_TagString: Can Move
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1738,7 +1738,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6261838875085568562, guid: 20285027be55d3f4fa7d0b12c17544bf, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3057,7 +3057,7 @@ GameObject:
   - component: {fileID: 1353372749}
   - component: {fileID: 1353372750}
   m_Layer: 9
-  m_Name: Layer 3_0
+  m_Name: potion (Blue) (1)
   m_TagString: Can Move
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3110,7 +3110,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6261838875085568562, guid: 20285027be55d3f4fa7d0b12c17544bf, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3294,7 +3294,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7711058996168144738, guid: f83b7795920a1f84e87a785a960d0ad6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4177,11 +4177,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8253daee2dc8c1546a2717ece69162f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveBackToOrigin
-  coveringGameObject: {fileID: 0}
+  coveringGameObject: {fileID: 118937091}
   originalPosition: []
   moveableObjects: []
-  surroundKeyPosition: {fileID: 0}
-  draggingController: {fileID: 0}
+  surroundKeyPosition: {fileID: 118937093}
+  draggingController: {fileID: 2114227504}
   grabbedItem: 0
   movedAway: 0
   targetKey: {fileID: 0}

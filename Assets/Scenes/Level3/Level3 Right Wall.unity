@@ -2118,7 +2118,7 @@ GameObject:
   - component: {fileID: 1001308782}
   - component: {fileID: 1001308781}
   m_Layer: 9
-  m_Name: potion
+  m_Name: potion_0
   m_TagString: Can Move
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2273,11 +2273,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8253daee2dc8c1546a2717ece69162f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveBackToOrigin
-  coveringGameObject: {fileID: 0}
+  coveringGameObject: {fileID: 1001308779}
   originalPosition: []
   moveableObjects: []
-  surroundKeyPosition: {fileID: 0}
-  draggingController: {fileID: 0}
+  surroundKeyPosition: {fileID: 1001308780}
+  draggingController: {fileID: 1579658454}
   grabbedItem: 0
   movedAway: 0
   targetKey: {fileID: 0}

@@ -7781,8 +7781,8 @@ MonoBehaviour:
   coveringGameObject: {fileID: 1291805409}
   originalPosition: []
   moveableObjects: []
-  surroundKeyPosition: {fileID: 0}
-  draggingController: {fileID: 0}
+  surroundKeyPosition: {fileID: 1291805412}
+  draggingController: {fileID: 1266861813}
   grabbedItem: 0
   movedAway: 0
   targetKey: {fileID: 0}

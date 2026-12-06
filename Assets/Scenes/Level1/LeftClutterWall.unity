@@ -193,10 +193,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8253daee2dc8c1546a2717ece69162f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveBackToOrigin
-  coveringGameObject: {fileID: 0}
+  coveringGameObject: {fileID: 8877126}
   originalPosition: []
   moveableObjects: []
-  surroundKeyPosition: {fileID: 0}
+  surroundKeyPosition: {fileID: 8877128}
   draggingController: {fileID: 0}
   grabbedItem: 0
   movedAway: 0

@@ -2010,11 +2010,11 @@ MonoBehaviour:
   coveringGameObject: {fileID: 543622175}
   originalPosition: []
   moveableObjects: []
-  surroundKeyPosition: {fileID: 0}
-  draggingController: {fileID: 0}
+  surroundKeyPosition: {fileID: 543622176}
+  draggingController: {fileID: 1592573322}
   grabbedItem: 0
   movedAway: 0
-  targetKey: {fileID: 1107352612}
+  targetKey: {fileID: 0}
 --- !u!1 &708952631
 GameObject:
   m_ObjectHideFlags: 0
