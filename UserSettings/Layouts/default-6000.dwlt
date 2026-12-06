@@ -301,8 +301,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "UnityEditor.MainToolbarWindow\u200B"
   m_Pos:
     serializedVersion: 2
-    x: -16000
-    y: -16000
+    x: 0
+    y: 0
     width: 1128
     height: 36
   m_SerializedDataModeController:
@@ -685,7 +685,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 78
+    y: 24
     width: 210
     height: 390
   m_SerializedDataModeController:
@@ -856,8 +856,8 @@ MonoBehaviour:
       - m_Data: 85672
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: Puzzle Pieces
-        m_OriginalName: Puzzle Pieces
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -865,10 +865,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_Data: 50984
+          m_Data: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 0
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 8}
@@ -900,8 +900,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 211
-    y: 78
+    x: 212
+    y: 24
     width: 647
     height: 390
   m_SerializedDataModeController:
@@ -1576,8 +1576,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: -16000
-    y: -15548
+    x: 0
+    y: 440
     width: 859
     height: 212
   m_SerializedDataModeController:
@@ -1628,10 +1628,7 @@ MonoBehaviour:
       m_Data: 54820
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 51450
-    - m_Data: 54804
-    - m_Data: 54814
-    - m_Data: 1000000000
+    - m_Data: 51382
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1664,7 +1661,7 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 51450
+    - m_Data: 51382
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1878,8 +1875,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 860
-    y: 78
+    x: 861
+    y: 24
     width: 267
     height: 628
   m_SerializedDataModeController:
